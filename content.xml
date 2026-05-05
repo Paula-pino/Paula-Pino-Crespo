@@ -1,0 +1,1198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605052240372EM977</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605052240373LTOMN</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Digital English Project: Creating Content Responsibly and Autonomously Portada</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Paula Pino Crespo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Este proyecto tiene como objetivo desarrollar la competencia comunicativa en inglés y la competencia digital del alumnado mediante la creación de un producto digital interactivo.
+
+El alumnado trabajará en inglés a través de tareas colaborativas en las que deberá investigar, seleccionar información, producir textos y presentar un producto final digital utilizando herramientas como Genially.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778012096452</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>4383a024-9565-4d30-96ca-b0ca3af466c7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>4383a024-9565-4d30-96ca-b0ca3af466c7</odePageId>
+      <odeBlockId>block-1778012116785-4x1zo4bb6</odeBlockId>
+      <blockName>Digital English Project: Creating Content Responsibly and Autonomously</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>4383a024-9565-4d30-96ca-b0ca3af466c7</odePageId>
+          <odeBlockId>block-1778012116785-4x1zo4bb6</odeBlockId>
+          <odeIdeviceId>idevice-1778012116776-wk0njda7a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación se desarrollará el proyecto para 3º de ESO de la asignatura de inglés.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012116776-wk0njda7a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación se desarrollará el proyecto para 3º de ESO de la asignatura de inglés.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012406344-vpkjxdu47</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012406344-vpkjxdu47</odePageId>
+      <odeBlockId>block-1778012410111-1v87zbn5r</odeBlockId>
+      <blockName>Presentación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012406344-vpkjxdu47</odePageId>
+          <odeBlockId>block-1778012410111-1v87zbn5r</odeBlockId>
+          <odeIdeviceId>idevice-1778012410107-inp6efzfn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://view.genially.com/69d8e3fa153a59a1a45b541e" title="https://view.genially.com/69d8e3fa153a59a1a45b541e">https://view.genially.com/69d8e3fa153a59a1a45b541e</a></p>
+<p>Este proyecto tiene como objetivo desarrollar la competencia comunicativa en inglés y la competencia digital del alumnado mediante la creación de un producto digital interactivo.</p>
+<p>El alumnado trabajará en inglés a través de tareas colaborativas en las que deberá investigar, seleccionar información, producir textos y presentar un producto final digital utilizando herramientas como Genially.</p>
+<p>El enfoque metodológico se basa en el aprendizaje basado en proyectos (ABP), fomentando la autonomía, la creatividad y el uso responsable de la tecnología.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012410107-inp6efzfn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://view.genially.com/69d8e3fa153a59a1a45b541e\" title=\"https://view.genially.com/69d8e3fa153a59a1a45b541e\">https://view.genially.com/69d8e3fa153a59a1a45b541e</a></p>\n<p>Este proyecto tiene como objetivo desarrollar la competencia comunicativa en inglés y la competencia digital del alumnado mediante la creación de un producto digital interactivo.</p>\n<p>El alumnado trabajará en inglés a través de tareas colaborativas en las que deberá investigar, seleccionar información, producir textos y presentar un producto final digital utilizando herramientas como Genially.</p>\n<p>El enfoque metodológico se basa en el aprendizaje basado en proyectos (ABP), fomentando la autonomía, la creatividad y el uso responsable de la tecnología.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012459624-vd6832ijk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012459624-vd6832ijk</odePageId>
+      <odeBlockId>block-1778012462341-k02x23dyf</odeBlockId>
+      <blockName>Protección</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012459624-vd6832ijk</odePageId>
+          <odeBlockId>block-1778012462341-k02x23dyf</odeBlockId>
+          <odeIdeviceId>idevice-1778012462340-1paqlup17</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://canva.link/1wdtt77pkzkuf0h" title="">https://canva.link/1wdtt77pkzkuf0h</a></p>
+<p>El alumnado aprenderá a proteger su identidad digital y a utilizar Internet de forma segura y responsable.</p>
+<p>🔐 Protección de datos personales<br />No compartir datos sensibles (dirección, teléfono, contraseñas)<br />Usar contraseñas seguras<br />Pensar antes de publicar contenido<br />🧠 Identidad digital<br />Todo lo que se publica deja huella<br />Mantener una imagen responsable en Internet<br />⚙️ Privacidad<br />Revisar configuración de redes sociales<br />No aceptar desconocidos<br />🌐 Seguridad en Internet<br />Evitar enlaces sospechosos<br />Descargar solo de sitios seguros<br />📚 Derechos de autor<br />Usar recursos con licencias Creative Commons<br />Citar siempre las fuentes<br />⚖️ Derechos digitales<br />Privacidad<br />Protección de datos<br />Derecho a la seguridad online</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012462340-1paqlup17","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://canva.link/1wdtt77pkzkuf0h\" title=\"\">https://canva.link/1wdtt77pkzkuf0h</a></p>\n<p>El alumnado aprenderá a proteger su identidad digital y a utilizar Internet de forma segura y responsable.</p>\n<p>🔐 Protección de datos personales<br />No compartir datos sensibles (dirección, teléfono, contraseñas)<br />Usar contraseñas seguras<br />Pensar antes de publicar contenido<br />🧠 Identidad digital<br />Todo lo que se publica deja huella<br />Mantener una imagen responsable en Internet<br />⚙️ Privacidad<br />Revisar configuración de redes sociales<br />No aceptar desconocidos<br />🌐 Seguridad en Internet<br />Evitar enlaces sospechosos<br />Descargar solo de sitios seguros<br />📚 Derechos de autor<br />Usar recursos con licencias Creative Commons<br />Citar siempre las fuentes<br />⚖️ Derechos digitales<br />Privacidad<br />Protección de datos<br />Derecho a la seguridad online</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012505751-fzk0now9g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012505751-fzk0now9g</odePageId>
+      <odeBlockId>block-1778012509095-mra0wtz5m</odeBlockId>
+      <blockName>Producto final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012505751-fzk0now9g</odePageId>
+          <odeBlockId>block-1778012509095-mra0wtz5m</odeBlockId>
+          <odeIdeviceId>idevice-1778012509091-g4qgfd4hi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El alumnado deberá crear un Genially interactivo en inglés (presentación o infografía) sobre un tema trabajado en clase.</p>
+<p>Requisitos:<br />-Uso del inglés como lengua principal<br />-Inclusión de información clara y organizada<br />-Elementos visuales e interactivos<br />-Uso responsable de recursos digitales<br />-El producto será presentado oralmente en clase.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012509091-g4qgfd4hi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El alumnado deberá crear un Genially interactivo en inglés (presentación o infografía) sobre un tema trabajado en clase.</p>\n<p>Requisitos:<br />-Uso del inglés como lengua principal<br />-Inclusión de información clara y organizada<br />-Elementos visuales e interactivos<br />-Uso responsable de recursos digitales<br />-El producto será presentado oralmente en clase.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012541277-jej0oo74t</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012541277-jej0oo74t</odePageId>
+      <odeBlockId>block-1778012543070-dl20q9jk4</odeBlockId>
+      <blockName>Actividad 1: Introducción al proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012541277-jej0oo74t</odePageId>
+          <odeBlockId>block-1778012543070-dl20q9jk4</odeBlockId>
+          <odeIdeviceId>idevice-1778012543066-vgd862rde</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta tarea vas a conocer en qué consiste el proyecto y qué vas a hacer durante las próximas sesiones.</p>
+<p>Vas a:</p>
+<p>-Visualizar la presentación del proyecto en Genially<br />-Entender el objetivo final del trabajo<br />-Resolver dudas iniciales<br />-Conocer las normas básicas de trabajo digital y colaboración<br />El objetivo es comprender bien el proyecto antes de empezar a trabajar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012543066-vgd862rde","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta tarea vas a conocer en qué consiste el proyecto y qué vas a hacer durante las próximas sesiones.</p>\n<p>Vas a:</p>\n<p>-Visualizar la presentación del proyecto en Genially<br />-Entender el objetivo final del trabajo<br />-Resolver dudas iniciales<br />-Conocer las normas básicas de trabajo digital y colaboración<br />El objetivo es comprender bien el proyecto antes de empezar a trabajar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012574982-tzs3sdjtl</odePageId>
+  <odeParentPageId>page-1778012541277-jej0oo74t</odeParentPageId>
+  <pageName>Actividad 2</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 2</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012574982-tzs3sdjtl</odePageId>
+      <odeBlockId>block-1778012590689-m63oksnky</odeBlockId>
+      <blockName>Act 2: Lluvia de ideas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012574982-tzs3sdjtl</odePageId>
+          <odeBlockId>block-1778012590689-m63oksnky</odeBlockId>
+          <odeIdeviceId>idevice-1778012590683-mwmfr1enn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta tarea comenzarás a pensar sobre el tema del proyecto y a trabajar el vocabulario en inglés.</p>
+<p>Vas a:</p>
+<p>-Compartir ideas con tus compañeros/as<br />-Escribir vocabulario en Padlet<br />-Activar conocimientos previos sobre el tema<br />-Construir un banco de palabras útil para el proyecto</p>
+<p>El objetivo es recopilar ideas y vocabulario útil para el trabajo final.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012590683-mwmfr1enn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta tarea comenzarás a pensar sobre el tema del proyecto y a trabajar el vocabulario en inglés.</p>\n<p>Vas a:</p>\n<p>-Compartir ideas con tus compañeros/as<br />-Escribir vocabulario en Padlet<br />-Activar conocimientos previos sobre el tema<br />-Construir un banco de palabras útil para el proyecto</p>\n<p>El objetivo es recopilar ideas y vocabulario útil para el trabajo final.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012620288-qwlogan4h</odePageId>
+  <odeParentPageId>page-1778012541277-jej0oo74t</odeParentPageId>
+  <pageName>Actividad 3</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 3</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012620288-qwlogan4h</odePageId>
+      <odeBlockId>block-1778012624571-o5zewxzkd</odeBlockId>
+      <blockName>Act 3: Búsqueda de información</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012620288-qwlogan4h</odePageId>
+          <odeBlockId>block-1778012624571-o5zewxzkd</odeBlockId>
+          <odeIdeviceId>idevice-1778012624567-lvzpaxjq2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta tarea vas a buscar información en inglés utilizando fuentes fiables.</p>
+<p>Vas a:</p>
+<p>-Buscar información en Internet (Google y páginas educativas)<br />-Seleccionar la información más importante<br />-Comprobar que las fuentes son fiables<br />-Tomar notas en inglés<br />El objetivo es reunir información útil para tu proyecto final.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012624567-lvzpaxjq2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta tarea vas a buscar información en inglés utilizando fuentes fiables.</p>\n<p>Vas a:</p>\n<p>-Buscar información en Internet (Google y páginas educativas)<br />-Seleccionar la información más importante<br />-Comprobar que las fuentes son fiables<br />-Tomar notas en inglés<br />El objetivo es reunir información útil para tu proyecto final.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012660229-9t0oaemzw</odePageId>
+  <odeParentPageId>page-1778012541277-jej0oo74t</odeParentPageId>
+  <pageName>Actividad 4</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 4</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012660229-9t0oaemzw</odePageId>
+      <odeBlockId>block-1778012663172-c726c72py</odeBlockId>
+      <blockName>Act 4: redacción del guión</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012660229-9t0oaemzw</odePageId>
+          <odeBlockId>block-1778012663172-c726c72py</odeBlockId>
+          <odeIdeviceId>idevice-1778012663168-ukq1ayrbr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta tarea vas a escribir el contenido que aparecerá en tu proyecto digital.</p>
+<p>Vas a:</p>
+<p>-Organizar tus ideas de forma clara<br />-Escribir textos en inglés en Google Docs<br />-Usar vocabulario y gramática adecuada<br />-Trabajar en equipo compartiendo ideas<br />El objetivo es crear la base escrita del producto final.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012663168-ukq1ayrbr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta tarea vas a escribir el contenido que aparecerá en tu proyecto digital.</p>\n<p>Vas a:</p>\n<p>-Organizar tus ideas de forma clara<br />-Escribir textos en inglés en Google Docs<br />-Usar vocabulario y gramática adecuada<br />-Trabajar en equipo compartiendo ideas<br />El objetivo es crear la base escrita del producto final.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012706106-27p2uv0oc</odePageId>
+  <odeParentPageId>page-1778012541277-jej0oo74t</odeParentPageId>
+  <pageName>Actividad 5</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 5</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Actividad 5</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012706106-27p2uv0oc</odePageId>
+      <odeBlockId>block-1778012707836-9hlsdng86</odeBlockId>
+      <blockName>Act 5: Creación del Genially</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012706106-27p2uv0oc</odePageId>
+          <odeBlockId>block-1778012707836-9hlsdng86</odeBlockId>
+          <odeIdeviceId>idevice-1778012707832-m9lx4cg4j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta tarea vas a diseñar tu producto digital final.</p>
+<p>Vas a:</p>
+<p>-Utilizar Genially para crear una presentación o infografía interactiva<br />-Incluir texto, imágenes y elementos visuales<br />-Diseñar un proyecto claro, creativo y atractivo<br />-Trabajar de forma colaborativa<br />El objetivo es crear un producto digital completo en inglés.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012707832-m9lx4cg4j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta tarea vas a diseñar tu producto digital final.</p>\n<p>Vas a:</p>\n<p>-Utilizar Genially para crear una presentación o infografía interactiva<br />-Incluir texto, imágenes y elementos visuales<br />-Diseñar un proyecto claro, creativo y atractivo<br />-Trabajar de forma colaborativa<br />El objetivo es crear un producto digital completo en inglés.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012751962-12szq1den</odePageId>
+  <odeParentPageId>page-1778012541277-jej0oo74t</odeParentPageId>
+  <pageName>Actividad 6</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 6</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012751962-12szq1den</odePageId>
+      <odeBlockId>block-1778012754228-yqfyhe4ca</odeBlockId>
+      <blockName>Act 6: Presentación oral</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012751962-12szq1den</odePageId>
+          <odeBlockId>block-1778012754228-yqfyhe4ca</odeBlockId>
+          <odeIdeviceId>idevice-1778012754224-doymzymmg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta tarea vas a presentar tu proyecto delante de la clase.</p>
+<p>Vas a:</p>
+<p>-Explicar tu Genially en inglés<br />-Hablar de forma clara y comprensible<br />-Practicar la expresión oral<br />-Apoyarte en tu trabajo digital<br />El objetivo es comunicar tu proyecto en inglés de forma oral.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012754224-doymzymmg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta tarea vas a presentar tu proyecto delante de la clase.</p>\n<p>Vas a:</p>\n<p>-Explicar tu Genially en inglés<br />-Hablar de forma clara y comprensible<br />-Practicar la expresión oral<br />-Apoyarte en tu trabajo digital<br />El objetivo es comunicar tu proyecto en inglés de forma oral.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012789087-dmply1u0p</odePageId>
+  <odeParentPageId>page-1778012541277-jej0oo74t</odeParentPageId>
+  <pageName>Actividad 7</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 7</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012789087-dmply1u0p</odePageId>
+      <odeBlockId>block-1778012790811-dpmgt8nm8</odeBlockId>
+      <blockName>Evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012789087-dmply1u0p</odePageId>
+          <odeBlockId>block-1778012790811-dpmgt8nm8</odeBlockId>
+          <odeIdeviceId>idevice-1778012790808-1x1idz1st</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta tarea vas a evaluar tu trabajo y el de tus compañeros/as.</p>
+<p>Vas a:</p>
+<p>-Realizar una autoevaluación<br />-Evaluar el trabajo de otros grupos<br />-Reflexionar sobre tu aprendizaje<br />-Utilizar una rúbrica de evaluación</p>
+<p>El objetivo es reflexionar sobre lo aprendido y mejorar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012790808-1x1idz1st","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta tarea vas a evaluar tu trabajo y el de tus compañeros/as.</p>\n<p>Vas a:</p>\n<p>-Realizar una autoevaluación<br />-Evaluar el trabajo de otros grupos<br />-Reflexionar sobre tu aprendizaje<br />-Utilizar una rúbrica de evaluación</p>\n<p>El objetivo es reflexionar sobre lo aprendido y mejorar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012809114-s6m2tiu7n</odePageId>
+  <odeParentPageId>page-1778012541277-jej0oo74t</odeParentPageId>
+  <pageName>Actividad 8</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 8</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012809114-s6m2tiu7n</odePageId>
+      <odeBlockId>block-1778012822357-gbie88p8d</odeBlockId>
+      <blockName>Reflexión final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012809114-s6m2tiu7n</odePageId>
+          <odeBlockId>block-1778012822357-gbie88p8d</odeBlockId>
+          <odeIdeviceId>idevice-1778012822352-2mbik9gzu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta última tarea vas a reflexionar sobre todo el proceso de aprendizaje.</p>
+<p>Vas a:</p>
+<p>-Pensar sobre el uso de la tecnología en el proyecto<br />-Identificar tus fortalezas y dificultades<br />-Escribir una breve reflexión personal<br />-Valorar lo que has aprendido<br />El objetivo es ser consciente de tu aprendizaje y tu progreso.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012822352-2mbik9gzu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta última tarea vas a reflexionar sobre todo el proceso de aprendizaje.</p>\n<p>Vas a:</p>\n<p>-Pensar sobre el uso de la tecnología en el proyecto<br />-Identificar tus fortalezas y dificultades<br />-Escribir una breve reflexión personal<br />-Valorar lo que has aprendido<br />El objetivo es ser consciente de tu aprendizaje y tu progreso.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012859163-y7u81aiav</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012859163-y7u81aiav</odePageId>
+      <odeBlockId>block-1778012863605-tbnpfglg3</odeBlockId>
+      <blockName>Línea temporal</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012859163-y7u81aiav</odePageId>
+          <odeBlockId>block-1778012863605-tbnpfglg3</odeBlockId>
+          <odeIdeviceId>idevice-1778012863603-hg2ahedto</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://view.genially.com/69df583a29141fe269824f87" title="">https://view.genially.com/69df583a29141fe269824f87</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012863603-hg2ahedto","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://view.genially.com/69df583a29141fe269824f87\" title=\"\">https://view.genially.com/69df583a29141fe269824f87</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012898718-mj00tqtac</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012898718-mj00tqtac</odePageId>
+      <odeBlockId>block-1778012900628-xbzl0lrvx</odeBlockId>
+      <blockName>Curación de contenidos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012898718-mj00tqtac</odePageId>
+          <odeBlockId>block-1778012900628-xbzl0lrvx</odeBlockId>
+          <odeIdeviceId>idevice-1778012900624-34qtugitp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Recursos para alumnado:</p>
+<p><a href="https://view.genially.com/69de04c30100ae54290968e1" title="">https://view.genially.com/69de04c30100ae54290968e1</a></p>
+<p>Recursos para profesorado:</p>
+<p><a href="https://padlet.com/ppincre840/mi-padlet-estiloso-t2m0omwksq2cx0ew" title="">https://padlet.com/ppincre840/mi-padlet-estiloso-t2m0omwksq2cx0ew</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012900624-34qtugitp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Recursos para alumnado:</p>\n<p><a href=\"https://view.genially.com/69de04c30100ae54290968e1\" title=\"\">https://view.genially.com/69de04c30100ae54290968e1</a></p>\n<p>Recursos para profesorado:</p>\n<p><a href=\"https://padlet.com/ppincre840/mi-padlet-estiloso-t2m0omwksq2cx0ew\" title=\"\">https://padlet.com/ppincre840/mi-padlet-estiloso-t2m0omwksq2cx0ew</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012951082-hv77aeo5x</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012951082-hv77aeo5x</odePageId>
+      <odeBlockId>block-1778012953985-upuersrpo</odeBlockId>
+      <blockName>Criterios de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012951082-hv77aeo5x</odePageId>
+          <odeBlockId>block-1778012953985-upuersrpo</odeBlockId>
+          <odeIdeviceId>idevice-1778012953980-lh41svqc7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Criterios:<br />-Comprensión de textos en inglés<br />-Expresión oral y escrita<br />-Uso de herramientas digitales<br />-Trabajo cooperativo<br />-Autonomía<br />-Uso responsable de Internet</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012953980-lh41svqc7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Criterios:<br />-Comprensión de textos en inglés<br />-Expresión oral y escrita<br />-Uso de herramientas digitales<br />-Trabajo cooperativo<br />-Autonomía<br />-Uso responsable de Internet</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778012989547-e5idbh17f</odePageId>
+  <odeParentPageId>page-1778012951082-hv77aeo5x</odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778012989547-e5idbh17f</odePageId>
+      <odeBlockId>block-1778012991167-l0khb6lb0</odeBlockId>
+      <blockName>Instrumentos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778012989547-e5idbh17f</odePageId>
+          <odeBlockId>block-1778012991167-l0khb6lb0</odeBlockId>
+          <odeIdeviceId>idevice-1778012991163-7qy20ghuk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Instrumentos:<br />-Rúbrica de evaluación<br />-Coevaluación<br />-Autoevaluación<br />-Observación docente</p>
+<p><a href="https://docs.google.com/document/d/1CNP5SGduX1jGmFudUIeq2uJOR_xVN6kf6SPRWjIuGlI/edit?tab=t.0#heading=h.v3kpl8zcktok" title="">https://docs.google.com/document/d/1CNP5SGduX1jGmFudUIeq2uJOR_xVN6kf6SPRWjIuGlI/edit?tab=t.0#heading=h.v3kpl8zcktok</a></p>
+<p><a href="https://view.genially.com/69df77ce660299d8b04d9277" title="">https://view.genially.com/69df77ce660299d8b04d9277</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSc6W0bLoHUKOvAJp3UzMZibIYAm4Zd3cAvoE0VHC3qqfsD7gQ/viewform">https://docs.google.com/forms/d/e/1FAIpQLSc6W0bLoHUKOvAJp3UzMZibIYAm4Zd3cAvoE0VHC3qqfsD7gQ/viewform</a></p>
+<p><a href="https://view.genially.com/69df77ce660299d8b04d9277">https://view.genially.com/69df77ce660299d8b04d9277</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778012991163-7qy20ghuk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Instrumentos:<br />-Rúbrica de evaluación<br />-Coevaluación<br />-Autoevaluación<br />-Observación docente</p>\n<p><a href=\"https://docs.google.com/document/d/1CNP5SGduX1jGmFudUIeq2uJOR_xVN6kf6SPRWjIuGlI/edit?tab=t.0#heading=h.v3kpl8zcktok\" title=\"\">https://docs.google.com/document/d/1CNP5SGduX1jGmFudUIeq2uJOR_xVN6kf6SPRWjIuGlI/edit?tab=t.0#heading=h.v3kpl8zcktok</a></p>\n<p><a href=\"https://view.genially.com/69df77ce660299d8b04d9277\" title=\"\">https://view.genially.com/69df77ce660299d8b04d9277</a><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSc6W0bLoHUKOvAJp3UzMZibIYAm4Zd3cAvoE0VHC3qqfsD7gQ/viewform\">https://docs.google.com/forms/d/e/1FAIpQLSc6W0bLoHUKOvAJp3UzMZibIYAm4Zd3cAvoE0VHC3qqfsD7gQ/viewform</a></p>\n<p><a href=\"https://view.genially.com/69df77ce660299d8b04d9277\">https://view.genially.com/69df77ce660299d8b04d9277</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778013248623-zz9j77crp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>16</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778013248623-zz9j77crp</odePageId>
+      <odeBlockId>block-1778013250537-ncgdqkkie</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778013248623-zz9j77crp</odePageId>
+          <odeBlockId>block-1778013250537-ncgdqkkie</odeBlockId>
+          <odeIdeviceId>idevice-1778013250533-thus2m2l6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1CNP5SGduX1jGmFudUIeq2uJOR_xVN6kf6SPRWjIuGlI/edit?tab=t.0#heading=h.v3kpl8zcktok" title="">https://docs.google.com/document/d/1CNP5SGduX1jGmFudUIeq2uJOR_xVN6kf6SPRWjIuGlI/edit?tab=t.0#heading=h.v3kpl8zcktok</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778013250533-thus2m2l6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1CNP5SGduX1jGmFudUIeq2uJOR_xVN6kf6SPRWjIuGlI/edit?tab=t.0#heading=h.v3kpl8zcktok\" title=\"\">https://docs.google.com/document/d/1CNP5SGduX1jGmFudUIeq2uJOR_xVN6kf6SPRWjIuGlI/edit?tab=t.0#heading=h.v3kpl8zcktok</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778013458882-odhtys1ul</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>17</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778013458882-odhtys1ul</odePageId>
+      <odeBlockId>block-1778013463890-gwoar0g6d</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778013458882-odhtys1ul</odePageId>
+          <odeBlockId>block-1778013463890-gwoar0g6d</odeBlockId>
+          <odeIdeviceId>idevice-1778013463886-oiu4iahdm</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Digital English Project: Creating Content Responsibly and Autonomously Portada</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Este proyecto tiene como objetivo desarrollar la competencia comunicativa en inglés y la competencia digital del alumnado mediante la creación de un producto digital interactivo.
+
+El alumnado trabajará en inglés a través de tareas colaborativas en las que deberá investigar, seleccionar información, producir textos y presentar un producto final digital utilizando herramientas como Genially.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Paula Pino Crespo</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
